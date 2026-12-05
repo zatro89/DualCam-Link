@@ -1,0 +1,6 @@
+{
+  "name": "DualCam Link",
+  "description": "Wireless dual-phone camera and remote controller over local Wi-Fi with 4K/60fps recording, orientation lock, and live low-latency preview.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,98 @@
+<resources>
+    <string name="app_name">DualCam Link</string>
+
+    <!-- Home Screen -->
+    <string name="home_tagline">WIRELESS LOCAL WI-FI STUDIO</string>
+    <string name="home_subtitle">Pair two phones on the same Wi-Fi network for zero-internet remote monitoring and 4K recording.</string>
+    <string name="role_camera_title">Camera Phone</string>
+    <string name="role_camera_desc">Mount on tripod. Streams live low-latency preview and records directly to DCIM/Camera.</string>
+    <string name="role_camera_badge">TRIPOD UNIT</string>
+    <string name="role_controller_title">Controller Phone</string>
+    <string name="role_controller_desc">Handheld remote monitor with tap-to-focus, zoom, exposure, lens, and orientation lock.</string>
+    <string name="role_controller_badge">REMOTE MONITOR</string>
+    <string name="home_wifi_note">Works completely offline over local Wi-Fi or mobile hotspot. No internet required.</string>
+
+    <!-- Permissions -->
+    <string name="perm_dialog_title">Permissions Required</string>
+    <string name="perm_camera_rationale">Camera Phone mode needs Camera and Microphone access to record video with audio, plus Nearby Wi-Fi access to advertise this camera on your local network.</string>
+    <string name="perm_controller_rationale">Controller mode needs Nearby Wi-Fi access to automatically discover Camera Phones on your local Wi-Fi network.</string>
+    <string name="perm_camera_label">Camera</string>
+    <string name="perm_camera_detail">Live video preview and up to 4K/60fps recording</string>
+    <string name="perm_mic_label">Microphone</string>
+    <string name="perm_mic_detail">Synchronized audio capture for MP4 videos</string>
+    <string name="perm_nearby_label">Local Network Discovery</string>
+    <string name="perm_nearby_detail">Automatic pairing over local Wi-Fi (no internet needed)</string>
+    <string name="perm_grant_action">Grant Permissions</string>
+    <string name="perm_settings_action">Open Settings</string>
+    <string name="perm_cancel">Cancel</string>
+    <string name="perm_denied_notice">Camera permission is required to start Camera Phone mode. Enable it in Android Settings or try again.</string>
+
+    <!-- Camera Phone Screen -->
+    <string name="camera_pairing_code_label">PAIRING CODE</string>
+    <string name="camera_local_address_label">LOCAL ADDRESS</string>
+    <string name="camera_waiting_controller">Waiting for Controller…</string>
+    <string name="camera_controller_connected">Controller Connected</string>
+    <string name="camera_controllers_connected">%1$d Controllers Connected</string>
+    <string name="camera_failsafe_banner">Wi-Fi Disconnected — Recording Continues Uninterrupted</string>
+    <string name="camera_dim_screen">Dim Screen</string>
+    <string name="camera_dim_wake_hint">BATTERY SAVER ACTIVE\nDouble-tap anywhere to wake screen</string>
+    <string name="camera_saved_toast">Saved to DCIM/Camera</string>
+    <string name="camera_stop_recording">Stop Recording</string>
+    <string name="camera_start_recording">Record Locally</string>
+    <string name="camera_exit_confirm_title">Recording in Progress</string>
+    <string name="camera_exit_confirm_body">Stop the active recording and save it to DCIM/Camera before leaving Camera Phone mode?</string>
+    <string name="camera_exit_stop_save">Stop &amp; Leave</string>
+    <string name="camera_stay">Keep Recording</string>
+    <string name="camera_picker_resolution_title">Resolution &amp; Frame Rate</string>
+    <string name="camera_picker_orientation_title">Recording Orientation Lock</string>
+    <string name="camera_picker_orientation_auto_desc">Follows physical phone rotation</string>
+    <string name="camera_picker_orientation_16_9_desc">Pin horizontal 16:9 widescreen</string>
+    <string name="camera_picker_orientation_9_16_desc">Pin vertical 9:16 portrait</string>
+    <string name="cd_resolution_picker">Change video resolution and frame rate</string>
+    <string name="cd_orientation_picker">Change recording orientation lock</string>
+    <string name="cd_zoom_controls">Toggle camera zoom slider</string>
+
+    <!-- Controller Discovery Screen -->
+    <string name="controller_title">Find Camera Phone</string>
+    <string name="controller_scanning">Scanning local Wi-Fi via mDNS…</string>
+    <string name="controller_no_devices">No cameras detected yet. Open Camera Phone mode on your tripod device on the same Wi-Fi network.</string>
+    <string name="controller_rescan">Rescan</string>
+    <string name="controller_manual_title">Manual IP Connection</string>
+    <string name="controller_manual_subtitle">Fallback when mDNS is blocked on your router</string>
+    <string name="controller_ip_hint">IP Address (e.g. 192.168.1.42)</string>
+    <string name="controller_port_hint">Port (e.g. 8765)</string>
+    <string name="controller_code_hint">4-Digit Pairing Code</string>
+    <string name="controller_connect">Connect</string>
+    <string name="controller_connecting">Connecting…</string>
+    <string name="controller_pair_dialog_title">Enter 4-Digit Pairing Code</string>
+    <string name="controller_pair_dialog_subtitle">Shown on %1$s (%2$s:%3$d)</string>
+
+    <!-- Controller Monitor Screen -->
+    <string name="monitor_live_badge">LIVE</string>
+    <string name="monitor_rec_badge">REC</string>
+    <string name="monitor_reconnecting">Link Lost — Camera Keeps Recording</string>
+    <string name="monitor_reconnect_action">Reconnect</string>
+    <string name="monitor_disconnect">Disconnect</string>
+    <string name="monitor_orientation_auto">Auto</string>
+    <string name="monitor_orientation_16_9">16:9</string>
+    <string name="monitor_orientation_9_16">9:16</string>
+    <string name="monitor_orientation_locked_rec">Locked while recording</string>
+    <string name="monitor_zoom">Zoom</string>
+    <string name="monitor_exposure">EV</string>
+    <string name="monitor_grid">Grid</string>
+    <string name="monitor_torch">Torch</string>
+    <string name="monitor_dim_remote">Dim Cam</string>
+    <string name="monitor_timer_off">Off</string>
+    <string name="monitor_saved_banner">Saved to DCIM/Camera</string>
+    <string name="monitor_waiting_stream">Waiting for camera video stream…</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_record_toggle">Start or stop recording</string>
+    <string name="cd_torch_toggle">Toggle camera torch</string>
+    <string name="cd_grid_toggle">Toggle Rule of Thirds grid</string>
+    <string name="cd_dim_toggle">Dim Camera Phone screen for battery saver</string>
+    <string name="cd_live_preview">Live wireless preview feed from Camera Phone</string>
+    <string name="cd_camera_role">Select Camera Phone mode</string>
+    <string name="cd_controller_role">Select Controller Phone mode</string>
+</resources>
